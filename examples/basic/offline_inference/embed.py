@@ -13,8 +13,10 @@ def parse_args():
     parser = EngineArgs.add_cli_args(parser)
     # Set example specific arguments
     parser.set_defaults(
-        model="intfloat/e5-small",
+        model="/home/xue/workspace/models/opt-125m",
         runner="pooling",
+        gpu_memory_utilization=0.65,
+        max_model_len=1024,
         enforce_eager=True,
     )
     return parser.parse_args()

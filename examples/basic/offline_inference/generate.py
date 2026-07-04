@@ -9,7 +9,11 @@ def create_parser():
     parser = FlexibleArgumentParser()
     # Add engine args
     EngineArgs.add_cli_args(parser)
-    parser.set_defaults(model="meta-llama/Llama-3.2-1B-Instruct")
+    parser.set_defaults(model="/home/xue/workspace/models/Qwen2.5-0.5B-Instruct")
+    parser.set_defaults(gpu_memory_utilization = 0.65)
+    parser.set_defaults(dtype="float16")
+    parser.set_defaults(trust_remote_code=True)
+    parser.set_defaults(max_model_len=512)
     # Add sampling params
     sampling_group = parser.add_argument_group("Sampling parameters")
     sampling_group.add_argument("--max-tokens", type=int)

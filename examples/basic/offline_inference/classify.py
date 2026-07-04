@@ -14,6 +14,8 @@ def parse_args():
     parser.set_defaults(
         model="jason9693/Qwen2.5-1.5B-apeach",
         runner="pooling",
+        gpu_memory_utilization=0.65,
+        max_model_len=1024,
         enforce_eager=True,
     )
     return parser.parse_args()
