@@ -71,3 +71,14 @@ Try it yourself with the following arguments:
 ```bash
 --model meta-llama/Llama-2-13b-chat-hf --cpu-offload-gb 10
 ```
+
+*执行脚本*
+```bash
+.venv/bin/python examples/basic/offline_inference/generate.py
+```
+
+*下载模型权重*
+```bash
+hf download jason9693/Qwen2.5-1.5B-apeach \                        
+  --local-dir /home/xue/models/Qwen2.5-1.5B-apeach
+```
